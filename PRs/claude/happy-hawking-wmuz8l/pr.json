@@ -1,0 +1,12 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj24ZmBWkpe2DAKGCFsp",
+  "description": "Points the wrapper at [redactle.net](https://redactle.net/) (`WebAppConfig.URL`), replaces the template's placeholder launcher icon with the app's own (black redaction bars, one revealed word in red, on a paper-coloured background), fills in `readme.yml`, and adds a phone-size screenshot in `docs/screenshots/`.",
+  "testing": [
+    "Open the app and check that the Redactle game loads full screen.",
+    "Check the launcher icon on the home screen shows redaction bars, not a white diamond.",
+    "Guess a word, close the app completely, reopen it and check the guess is still there.",
+    "Rotate the device and check the game stays as it was.",
+    "Press Back and check the app closes when the page has no history to go back to."
+  ]
+}
