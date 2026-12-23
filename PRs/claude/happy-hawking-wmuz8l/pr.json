@@ -1,13 +1,13 @@
 {
   "type": "llm",
   "session": "https://claude.ai/code/session_011Hqj24ZmBWkpe2DAKGCFsp",
-  "description": "Points the wrapper at [redactle.net](https://redactle.net/) (`WebAppConfig.URL`), replaces the template's placeholder launcher icon with the app's own (black redaction bars, one revealed word in red, on a paper-coloured background), fills in `readme.yml`, and adds a phone-size screenshot in `docs/screenshots/`. The app background is now the page's dark colour (`#111519`), so the status bar and navigation bar blend into the page, with light icons.",
+  "description": "Points the wrapper at [redactle.net](https://redactle.net/) (`WebAppConfig.URL`), replaces the template's placeholder launcher icon with the app's own (black redaction bars, one revealed word in red, on a paper-coloured background), fills in `readme.yml`, and adds a phone-size screenshot in `docs/screenshots/`. The app background is now the page's dark colour (`#191e24`, the colour of the page header), so the status bar and navigation bar blend into the page, with light icons.",
   "testing": [
     "Open the app and check that the Redactle game loads full screen.",
     "Check the launcher icon on the home screen shows redaction bars, not a white diamond.",
     "Guess a word, close the app completely, reopen it and check the guess is still there.",
     "Rotate the device and check the game stays as it was.",
     "Press Back and check the app closes when the page has no history to go back to.",
-    "Check the status bar is the same dark colour as the page's header, with no white strip, and its clock and icons are light and visible."
+    "Check the status bar is the exact same colour as the page's header, with no visible seam or strip, and its clock and icons are light and visible."
   ]
 }
