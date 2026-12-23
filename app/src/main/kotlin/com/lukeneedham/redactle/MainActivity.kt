@@ -2,7 +2,9 @@ package com.lukeneedham.redactle
 
 import android.os.Bundle
 import android.view.WindowManager
+import android.graphics.Color
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import com.lukeneedham.common.webview.WebViewHost
@@ -10,14 +12,18 @@ import com.lukeneedham.common.webview.WebViewScreen
 
 /**
  * One [WebViewHost] showing [WebAppConfig.URL], drawn full screen by [WebViewScreen]. Both are the shared library's: the page, Back through
- * its history, the retry screen, and, in debug builds, a gear with the debug pages (logs, crashes, network), the inspector and the layout report.
+ * its history, the retry screen, and, in debug builds, a debug button (drawn by [RedactleDebugButton]) with the debug pages (logs, crashes, network), the inspector and the layout report.
  */
 class MainActivity : ComponentActivity() {
     private lateinit var host: WebViewHost
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+        // The page is dark: transparent bars over its background, with light icons whatever the phone's own theme is
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+        )
         if (WebAppConfig.KEEP_SCREEN_ON) window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
 
         host = WebViewHost(
@@ -29,7 +35,7 @@ class MainActivity : ComponentActivity() {
             retryLabel = getString(R.string.error_retry),
             debug = BuildConfig.DEBUG,
         )
-        setContent { WebViewScreen(host) }
+        setContent { WebViewScreen(host, debugButton = { onClick -> RedactleDebugButton(onClick) }) }
         host.start(savedInstanceState)
     }
 

@@ -2,11 +2,12 @@
 # specific to the app; never edit README.md. The text below is a placeholder: replace it, and keep it accurate.
 
 name: "Redactle"
-tagline: "TODO: the page this wraps, in one line."
+tagline: "The Redactle word-guessing game, as an Android app."
 
 description: |
-  TODO: Redactle is a minimal Android app that wraps [the page](https://example.com/) in a full-screen `WebView`, so it opens
-  like an app. Say what the page is, and what the wrapper adds (orientation, screen kept on, saves kept between launches).
+  Redactle is a minimal Android app that wraps [redactle.net](https://redactle.net/), the daily game where you guess the words of a
+  redacted Wikipedia article, in a full-screen `WebView`, so it opens like an app. Cookies and storage are kept between launches, so
+  your game progress and stats survive.
 
 # A wrapper has no previews to render: commit a screenshot of the page at phone size into docs/screenshots/ (docs/webview-app.md)
 screenshots: manual
