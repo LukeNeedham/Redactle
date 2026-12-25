@@ -5,7 +5,7 @@ coreKtx = "1.16.0"
 activity = "1.13.0"
 compose-plugin = "1.10.3" # the shared library is built on it
 # The shared library: the logger, the crash handler, the debug pages and the WebView of a wrapper. This entry is the only place its version lives: ci-workflows bumps it by auto-merge PRs
-common = "3.0.2"
+common = "3.1.0"
 
 [libraries]
 common = { module = "com.lukeneedham:common", version.ref = "common" }
