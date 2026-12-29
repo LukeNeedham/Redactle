@@ -1,0 +1,9 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj26EB2AmuP2vT8XCLXJ",
+  "description": "Hides the ad banner at the top of [redactle.net](https://redactle.net/) and removes the space the page keeps free for it, with two selectors in `WebAppConfig.SITE_CSS`: `.publift-header-slot-mobile` (the banner) and `.publift-header-spacer-mobile` (the empty space).",
+  "testing": [
+    "Open the app and check there is no ad banner or \"Supporters and educators don't see ads\" label at the top.",
+    "Check the article starts directly under the header, with no empty strip where the ad was."
+  ]
+}
