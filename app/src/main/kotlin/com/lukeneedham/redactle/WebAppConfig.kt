@@ -10,7 +10,7 @@ object WebAppConfig {
 
     /**
      * CSS rules of this site for the shared ad blocker: the selectors of its own ad slots, or a layout fix where the page reserves room for
-     * them, as plain CSS (`".ad-slot{display:none !important}"`). Empty until the site has ads the shared blocker does not know.
+     * them, as plain CSS (`".ad-slot{display:none !important}"`). Here: the ad banner at the top and the space the page keeps free for it.
      */
-    const val SITE_CSS = ""
+    const val SITE_CSS = ".publift-header-slot-mobile,.publift-header-spacer-mobile{display:none !important}"
 }
